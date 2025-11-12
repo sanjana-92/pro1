@@ -1,0 +1,16 @@
+pipeline{
+agent any 
+stages{
+stage('build and test'){
+steps{echo 'build and test successfully'}
+}stage ('generate artifact '){
+steps{
+echo"artifact generatio is successful"}
+}
+}
+post{
+success{
+echo 'pipeline completed successful'
+}
+}
+}
